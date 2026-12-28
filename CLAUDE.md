@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Status
 
-Specification only: there is no source code, toolchain, build, lint, or test setup yet. `SPEC.md` (Korean, draft v0.5) is the source of truth; read the relevant section before implementing. Add the build and test commands here, including how to run a single test, once a stack is chosen.
+The first implementation covers Go and browser JavaScript serialization. Read SPEC.md (v0.5) and PROTOCOL.md before changes. Build with `go build ./...`, check with `go vet ./...`, run all tests with `make test`, or run one with `go test ./internal/protocol -run TestVectors`. See README.md for planned components.
 
 Read PROTOCOL.md and vectors.json for the PoC signing profile, serialization, protected route and permission checks. The vectors cover serialization only.
 
